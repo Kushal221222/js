@@ -21,3 +21,5 @@
 
 //WD=> staging Area=>local repo=>remote repo
 //  =>       git add => git commit=> 
+
+//! merging
