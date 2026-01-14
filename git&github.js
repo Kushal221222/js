@@ -8,7 +8,8 @@
 //! commands
 //* git init-> initialize empty git repository
 //  git config --global --list =>list global confi
-// - -global init.defaultBranch "main"
+//  
+
 // git config --global user.email
 
 //* stage change -> commit change
@@ -23,3 +24,6 @@
 //  =>       git add => git commit=> 
 
 //! merging
+//? Branching
+//* git branch <branch_name>->creates anew branch
+//* git switch <branch_name>-> switch betwn branch
